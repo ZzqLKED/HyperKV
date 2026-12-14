@@ -1,0 +1,57 @@
+model,budget_tokens,task,method,score,source
+R1-Llama-8B,1600,sNIAH,Full KV,72.2,Main T3
+R1-Llama-8B,1600,sNIAH,StreamingLLM,13.5,Main T3
+R1-Llama-8B,1600,sNIAH,SnapKV,48.6,Main T3
+R1-Llama-8B,1600,sNIAH,CAKE,59.4,Main T3
+R1-Llama-8B,1600,sNIAH,OBCache,60.5,Main T3
+R1-Llama-8B,1600,sNIAH,DefensiveKV,52.9,Main T3
+R1-Llama-8B,1600,sNIAH,HyperKV,62.1,Main T3
+R1-Llama-8B,1600,mNIAH,Full KV,176.2,Main T3
+R1-Llama-8B,1600,mNIAH,StreamingLLM,37.9,Main T3
+R1-Llama-8B,1600,mNIAH,SnapKV,139.1,Main T3
+R1-Llama-8B,1600,mNIAH,CAKE,145.3,Main T3
+R1-Llama-8B,1600,mNIAH,OBCache,167.6,Main T3
+R1-Llama-8B,1600,mNIAH,DefensiveKV,153.3,Main T3
+R1-Llama-8B,1600,mNIAH,HyperKV,168.4,Main T3
+R1-Llama-8B,3200,sNIAH,Full KV,72.2,Main T3
+R1-Llama-8B,3200,sNIAH,StreamingLLM,23.8,Main T3
+R1-Llama-8B,3200,sNIAH,SnapKV,57.9,Main T3
+R1-Llama-8B,3200,sNIAH,CAKE,67.5,Main T3
+R1-Llama-8B,3200,sNIAH,OBCache,69.5,Main T3
+R1-Llama-8B,3200,sNIAH,DefensiveKV,60.0,Main T3
+R1-Llama-8B,3200,sNIAH,HyperKV,72.7,Main T3
+R1-Llama-8B,3200,mNIAH,Full KV,176.2,Main T3
+R1-Llama-8B,3200,mNIAH,StreamingLLM,51.5,Main T3
+R1-Llama-8B,3200,mNIAH,SnapKV,157.0,Main T3
+R1-Llama-8B,3200,mNIAH,CAKE,169.5,Main T3
+R1-Llama-8B,3200,mNIAH,OBCache,172.7,Main T3
+R1-Llama-8B,3200,mNIAH,DefensiveKV,169.1,Main T3
+R1-Llama-8B,3200,mNIAH,HyperKV,174.8,Main T3
+R1-Qwen-14B,1600,sNIAH,Full KV,97.7,Main T3
+R1-Qwen-14B,1600,sNIAH,StreamingLLM,14.0,Main T3
+R1-Qwen-14B,1600,sNIAH,SnapKV,54.9,Main T3
+R1-Qwen-14B,1600,sNIAH,CAKE,56.9,Main T3
+R1-Qwen-14B,1600,sNIAH,OBCache,76.5,Main T3
+R1-Qwen-14B,1600,sNIAH,DefensiveKV,60.6,Main T3
+R1-Qwen-14B,1600,sNIAH,HyperKV,89.5,Main T3
+R1-Qwen-14B,1600,mNIAH,Full KV,185.1,Main T3
+R1-Qwen-14B,1600,mNIAH,StreamingLLM,13.3,Main T3
+R1-Qwen-14B,1600,mNIAH,SnapKV,95.3,Main T3
+R1-Qwen-14B,1600,mNIAH,CAKE,34.8,Main T3
+R1-Qwen-14B,1600,mNIAH,OBCache,140.8,Main T3
+R1-Qwen-14B,1600,mNIAH,DefensiveKV,121.9,Main T3
+R1-Qwen-14B,1600,mNIAH,HyperKV,176.2,Main T3
+R1-Qwen-14B,3200,sNIAH,Full KV,97.7,Main T3
+R1-Qwen-14B,3200,sNIAH,StreamingLLM,21.9,Main T3
+R1-Qwen-14B,3200,sNIAH,SnapKV,70.2,Main T3
+R1-Qwen-14B,3200,sNIAH,CAKE,72.7,Main T3
+R1-Qwen-14B,3200,sNIAH,OBCache,88.6,Main T3
+R1-Qwen-14B,3200,sNIAH,DefensiveKV,78.4,Main T3
+R1-Qwen-14B,3200,sNIAH,HyperKV,98.5,Main T3
+R1-Qwen-14B,3200,mNIAH,Full KV,185.1,Main T3
+R1-Qwen-14B,3200,mNIAH,StreamingLLM,28.9,Main T3
+R1-Qwen-14B,3200,mNIAH,SnapKV,128.4,Main T3
+R1-Qwen-14B,3200,mNIAH,CAKE,83.8,Main T3
+R1-Qwen-14B,3200,mNIAH,OBCache,147.2,Main T3
+R1-Qwen-14B,3200,mNIAH,DefensiveKV,163.9,Main T3
+R1-Qwen-14B,3200,mNIAH,HyperKV,183.6,Main T3

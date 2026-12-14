@@ -1,0 +1,6 @@
+method,HQA,2Wiki,Musq,Avg
+w/o Accumulation,35.36,46.89,28.78,37.01
+Attention Only,29.84,37.92,22.55,30.10
+Structure Only,37.55,40.46,27.82,35.28
+Score Summation,40.92,47.42,28.42,38.92
+HyperKV,41.04,50.65,29.17,40.29
